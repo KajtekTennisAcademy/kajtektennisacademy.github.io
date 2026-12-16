@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kajtek Tennis Academy</title>
+<meta name="description" content="Kajtek Tennis Academy: tenis dla dzieci w Mińsku Mazowieckim. Zapisy, płatności, nieobecności i ogłoszenia.">
+<meta name="theme-color" content="#2F7D4F">
+<meta name="color-scheme" content="light dark">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Kajtek Tennis">
+<style>
+  html, body { margin: 0; height: 100%; background: #F3F6EF; }
+  @media (prefers-color-scheme: dark) { html, body { background: #0E1310; } }
+  iframe { border: 0; display: block; width: 100%; height: 100vh; height: 100dvh; }
+</style>
+</head>
+<body>
+<iframe id="app" title="Kajtek Tennis Academy" allow="clipboard-write"></iframe>
+<script>
+  // ↓↓↓ WKLEJ TUTAJ link do aplikacji z Apps Script (kończy się na /exec) ↓↓↓
+  const APP = 'https://script.google.com/macros/s/AKfycbwBmgOQ9m6w9RWt6VCJpQI07xiRaDy4g8Ce7vUWBwLfIz14MkaVON709lG9Y5dhFLrhag/exec';
+  // przekazujemy dalej parametry linku (?zapis=1, ?r=..., ?o=..., ?p=...)
+  document.getElementById('app').src = APP + location.search;
+</script>
+</body>
+</html>
